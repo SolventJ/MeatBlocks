@@ -1,9 +1,7 @@
 {
   "type": "minecraft:crafting_shaped",
   "key": {
-    "#": {
-      "item": "meatblocks:polished_hard_mutton_slab"
-    }
+    "#": "meatblocks:polished_hard_mutton_slab"
   },
   "pattern": [
     "#",

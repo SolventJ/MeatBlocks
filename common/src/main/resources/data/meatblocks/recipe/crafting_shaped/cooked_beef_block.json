@@ -1,9 +1,7 @@
 {
   "type": "minecraft:crafting_shaped",
   "key": {
-    "#": {
-      "item": "minecraft:cooked_beef"
-    }
+    "#": "minecraft:cooked_beef"
   },
   "pattern": [
     "###",

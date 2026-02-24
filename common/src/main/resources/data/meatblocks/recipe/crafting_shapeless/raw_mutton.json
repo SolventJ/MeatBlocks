@@ -1,9 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    {
-      "item": "meatblocks:raw_mutton_block"
-    }
+    "meatblocks:raw_mutton_block"
   ],
   "result": {
     "count": 9,

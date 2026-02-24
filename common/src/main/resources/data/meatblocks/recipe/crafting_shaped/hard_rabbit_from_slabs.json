@@ -1,9 +1,7 @@
 {
   "type": "minecraft:crafting_shaped",
   "key": {
-    "#": {
-      "item": "meatblocks:hard_rabbit_slab"
-    }
+    "#": "meatblocks:hard_rabbit_slab"
   },
   "pattern": [
     "#",

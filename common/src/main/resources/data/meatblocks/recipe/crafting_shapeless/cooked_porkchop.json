@@ -1,9 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    {
-      "item": "meatblocks:cooked_pork_block"
-    }
+    "meatblocks:cooked_pork_block"
   ],
   "result": {
     "count": 9,

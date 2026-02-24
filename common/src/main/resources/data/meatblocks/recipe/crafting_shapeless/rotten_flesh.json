@@ -1,9 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    {
-      "item": "meatblocks:rotten_flesh_block"
-    }
+    "meatblocks:rotten_flesh_block"
   ],
   "result": {
     "count": 9,

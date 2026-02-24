@@ -1,12 +1,8 @@
 {
   "type": "minecraft:crafting_shaped",
   "key": {
-    "M": {
-      "item": "minecraft:mutton"
-    },
-    "S": {
-      "tag": "c:stones"
-    }
+    "M": "minecraft:mutton",
+    "S": "#c:stones"
   },
   "pattern": [
     "MMM",

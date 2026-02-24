@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "#": {
-      "item": "meatblocks:hard_chicken"
-    }
+    "#": "meatblocks:hard_chicken"
   },
   "pattern": [
     "#  ",

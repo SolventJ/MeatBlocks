@@ -1,12 +1,8 @@
 {
   "type": "minecraft:crafting_shaped",
   "key": {
-    "M": {
-      "item": "minecraft:chicken"
-    },
-    "S": {
-      "tag": "c:stones"
-    }
+    "M": "minecraft:chicken",
+    "S": "#c:stones"
   },
   "pattern": [
     "MMM",

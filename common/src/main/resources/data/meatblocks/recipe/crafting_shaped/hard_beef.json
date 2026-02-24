@@ -1,12 +1,8 @@
 {
   "type": "minecraft:crafting_shaped",
   "key": {
-    "M": {
-      "item": "minecraft:beef"
-    },
-    "S": {
-      "tag": "c:stones"
-    }
+    "M": "minecraft:beef",
+    "S": "#c:stones"
   },
   "pattern": [
     "MMM",

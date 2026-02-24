@@ -1,8 +1,6 @@
 {
   "type": "minecraft:stonecutting",
-  "ingredient": {
-    "item": "meatblocks:polished_hard_mutton"
-  },
+  "ingredient": "meatblocks:polished_hard_mutton",
   "result": {
     "count": 1,
     "id": "meatblocks:hard_mutton_stairs"

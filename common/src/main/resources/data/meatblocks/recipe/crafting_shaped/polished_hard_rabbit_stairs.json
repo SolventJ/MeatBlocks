@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "#": {
-      "item": "meatblocks:polished_hard_rabbit"
-    }
+    "#": "meatblocks:polished_hard_rabbit"
   },
   "pattern": [
     "#  ",

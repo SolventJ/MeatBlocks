@@ -1,8 +1,6 @@
 {
   "type": "minecraft:stonecutting",
-  "ingredient": {
-    "item": "meatblocks:polished_hard_rabbit"
-  },
+  "ingredient": "meatblocks:polished_hard_rabbit",
   "result": {
     "count": 1,
     "id": "meatblocks:hard_rabbit"

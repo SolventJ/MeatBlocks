@@ -1,12 +1,8 @@
 {
   "type": "minecraft:crafting_shaped",
   "key": {
-    "M": {
-      "item": "minecraft:porkchop"
-    },
-    "S": {
-      "tag": "c:stones"
-    }
+    "M": "minecraft:porkchop",
+    "S": "#c:stones"
   },
   "pattern": [
     "MMM",
